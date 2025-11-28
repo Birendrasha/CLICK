@@ -1,0 +1,26 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{ 
+    width: 100%;
+    height: 100%;
+}
+.main{ 
+    width: 100%;
+    height: 100%;
+   
+}
+.box{ 
+    width: 100%;
+    height: 100%;display: flex;
+    justify-content: center;
+    align-items: center; 
+    background-color: rgb(189, 174, 169);
+    text-decoration: solid;
+    /* font-size: larger; */ gap: 40px;
+    font: 900;
+    font-size: 50px;
+    color:aqua;
+    }
